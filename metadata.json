@@ -1,0 +1,6 @@
+{
+  "name": "KOVA — Architectural Residences",
+  "description": "Cinematic architectural real-estate showcase featuring Caldera Pavilion, spatial studies, gallery plates, and private viewing inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
