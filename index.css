@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #08080a;
+    color: #f4f1ea;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+@keyframes kenBurnsZoomIn {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.075) translate3d(-0.6%, -0.4%, 0);
+  }
+}
+
+@keyframes kenBurnsZoomOut {
+  0% {
+    transform: scale(1.075) translate3d(0.6%, -0.3%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+.animate-ken-burns-in {
+  animation: kenBurnsZoomIn 11s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+}
+
+.animate-ken-burns-out {
+  animation: kenBurnsZoomOut 11s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+}
+
+.animation-paused {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ken-burns-in,
+  .animate-ken-burns-out {
+    animation: none !important;
+    transform: none !important;
+  }
+}
